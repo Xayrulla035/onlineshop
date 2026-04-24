@@ -1,0 +1,9 @@
+$HindMadurai:("Bold", 700), ("Regular", 400) ("SemiBold", 600);
+
+@each $name, $weight in $HindMadurai{
+    @font-face {
+        font-family: "Roboto";
+        src: url("../fonds/HindMadurai-#{name}.ttf");
+        font-weight: $weight;
+    }
+}
